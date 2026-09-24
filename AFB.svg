@@ -58,14 +58,14 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
-     inkscape:zoom="0.74354127"
-     inkscape:cx="560.82966"
-     inkscape:cy="793.5"
-     inkscape:window-width="2560"
-     inkscape:window-height="1382"
-     inkscape:window-x="0"
-     inkscape:window-y="27"
-     inkscape:window-maximized="1"
+     inkscape:zoom="1.0515261"
+     inkscape:cx="379.44848"
+     inkscape:cy="822.13838"
+     inkscape:window-width="1473"
+     inkscape:window-height="1369"
+     inkscape:window-x="1490"
+     inkscape:window-y="140"
+     inkscape:window-maximized="0"
      inkscape:current-layer="g15" />
   <g
      id="g15"
@@ -752,22 +752,13 @@
        id="path343" />
     <text
        xml:space="preserve"
-       transform="matrix(1,0,0,-1,407.13,89.325)"
-       style="font-variant:normal;font-weight:normal;font-size:6.025px;font-family:ArialMT;-inkscape-font-specification:ArialMT;writing-mode:lr-tb;fill:#595959;fill-opacity:1;fill-rule:nonzero;stroke:none"
-       id="text347"><tspan
-         x="0 3.0004499 6.7419748 9.742425 13.48395 16.4844 20.225925 23.226376 24.726601 26.967899 28.468124 32.209648 35.210098"
-         y="0"
-         sodipodi:role="line"
-         id="tspan345">Luggage trunk</tspan></text>
-    <text
-       xml:space="preserve"
        transform="matrix(1,0,0,-1,397.88,1067.9)"
        style="font-variant:normal;font-weight:normal;font-size:6px;font-family:ArialMT;-inkscape-font-specification:ArialMT;writing-mode:lr-tb;fill:#595959;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="text351"><tspan
-         x="0 3.75 7.494 10.494 11.988 14.988 18.732 20.232 23.232 26.976 31.476 35.220001 38.220001 40.464001 41.964001 47.208 50.208 53.952"
+         x="0"
          y="0"
          sodipodi:role="line"
-         id="tspan349">Engine compartment</tspan></text>
+         id="tspan349">Under Rear Seat</tspan></text>
     <path
        d="m 486.14,468.83 h 2.8347 v 8.504 H 486.14 Z"
        style="fill:#ffc000;fill-opacity:1;fill-rule:evenodd;stroke:none"
@@ -4334,5 +4325,243 @@
          y="0"
          sodipodi:role="line"
          id="tspan2065">AUX roof lamps </tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 304.1848,304.14605 -55.75409,-55.7541"
+       id="path3382" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 304.05664,192.61998 -55.75409,55.7541"
+       id="path3382-3" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 524.95555,304.5606 55.75409,-55.7541"
+       id="path3382-6" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 525.08371,193.03453 55.75409,55.7541"
+       id="path3382-3-7" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 304.39594,303.83653 220.73084,0.116"
+       id="path3433"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.75px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 304.25635,193.26471 220.73084,0.116"
+       id="path3433-5"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3605"
+       width="48.923775"
+       height="30.072433"
+       x="318.34714"
+       y="-286.31494"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3605-3"
+       width="48.923775"
+       height="30.072433"
+       x="318.22897"
+       y="-243.56204"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629"
+       width="22.267136"
+       height="11.246102"
+       x="381.65253"
+       y="-286.30478"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-5"
+       width="22.267136"
+       height="11.246102"
+       x="381.82227"
+       y="-267.53098"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-6"
+       width="22.267136"
+       height="11.246102"
+       x="381.85007"
+       y="-244.68817"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-5-2"
+       width="22.267136"
+       height="11.246102"
+       x="382.01981"
+       y="-225.91438"
+       transform="scale(1,-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3605-9"
+       width="48.923775"
+       height="30.072433"
+       x="-509.87201"
+       y="-286.79785"
+       transform="scale(-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3605-3-1"
+       width="48.923775"
+       height="30.072433"
+       x="-509.99017"
+       y="-244.04495"
+       transform="scale(-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-2"
+       width="22.267136"
+       height="11.246102"
+       x="-446.56659"
+       y="-286.78769"
+       transform="scale(-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-5-7"
+       width="22.267136"
+       height="11.246102"
+       x="-446.39685"
+       y="-268.01389"
+       transform="scale(-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-6-0"
+       width="22.267136"
+       height="11.246102"
+       x="-446.36908"
+       y="-245.17108"
+       transform="scale(-1)" />
+    <rect
+       style="fill:none;stroke:#000011;stroke-width:1.5;stroke-linejoin:round"
+       id="rect3629-5-2-9"
+       width="22.267136"
+       height="11.246102"
+       x="-446.19934"
+       y="-226.39726"
+       transform="scale(-1)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:12px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="327.92294"
+       y="-267.71243"
+       id="text3790"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788"
+         style="stroke-width:0.75"
+         x="327.92294"
+         y="-267.71243">RL04</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:12px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="469.82166"
+       y="-266.51151"
+       id="text3790-3"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-6"
+         style="stroke-width:0.75"
+         x="469.82166"
+         y="-266.51151">RL03</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:12px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="327.52213"
+       y="-224.94943"
+       id="text3790-0"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-62"
+         style="stroke-width:0.75"
+         x="327.52213"
+         y="-224.94943">RL02</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:12px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="469.08621"
+       y="-224.85774"
+       id="text3790-6"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-1"
+         style="stroke-width:0.75"
+         x="469.08621"
+         y="-224.85774">RL01</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="426.10861"
+       y="-278.15305"
+       id="text3790-8"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-7"
+         style="font-size:8px;stroke-width:0.75"
+         x="426.10861"
+         y="-278.15305">FL01</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="425.58304"
+       y="-217.89709"
+       id="text3790-8-9"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-7-2"
+         style="font-size:8px;stroke-width:0.75"
+         x="425.58304"
+         y="-217.89709">FL04</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="425.17084"
+       y="-236.27293"
+       id="text3790-8-0"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-7-23"
+         style="font-size:8px;stroke-width:0.75"
+         x="425.17084"
+         y="-236.27293">FL03</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="424.77844"
+       y="-259.28424"
+       id="text3790-8-7"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan3788-7-5"
+         style="font-size:8px;stroke-width:0.75"
+         x="424.77844"
+         y="-259.28424">FL02</tspan></text>
+    <path
+       d="m 277.54204,246.09115 c 0,1.57 -1.27,2.84 -2.83,2.84 -1.57,0 -2.84,-1.27 -2.84,-2.84 0,-1.56 1.27,-2.83 2.84,-2.83 1.56,0 2.83,1.27 2.83,2.83 z"
+       style="fill:none;stroke:#000000;stroke-width:0.75075;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"
+       id="path925-9" />
+    <path
+       d="m 553.36934,245.76651 c 0,1.57 -1.27,2.84 -2.83,2.84 -1.57,0 -2.84,-1.27 -2.84,-2.84 0,-1.56 1.27,-2.83 2.84,-2.83 1.56,0 2.83,1.27 2.83,2.83 z"
+       style="fill:none;stroke:#000000;stroke-width:0.75075;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2;stroke-dasharray:none;stroke-opacity:1"
+       id="path925-2" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:12px;line-height:1;font-family:sans-serif;letter-spacing:0.75px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.75"
+       x="248.19934"
+       y="-171.00836"
+       id="text9472"
+       transform="scale(1,-1)"><tspan
+         sodipodi:role="line"
+         id="tspan9470"
+         style="stroke-width:0.75"
+         x="248.19934"
+         y="-171.00836">MTA 01564 8 x Mini fuse &amp; 4 x Micro Relay module</tspan></text>
   </g>
 </svg>
